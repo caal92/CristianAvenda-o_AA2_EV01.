@@ -3,11 +3,7 @@ Evidencia: GA7-220501096-AA2-EV01
 Proyecto: Sistema de Inventario JDBC
 
 Enlace del repositorio:
-PENDIENTE_DE_AGREGAR_URL_DEL_REPOSITORIO_REMOTO
+https://github.com/caal92/CristianAvenda-o_AA2_EV01.
 
 Nota:
-El proyecto fue inicializado con Git localmente. Despues de crear el repositorio remoto, agregue la URL en este archivo y publique el codigo con:
-
-git remote add origin URL_DEL_REPOSITORIO
-git branch -M main
-git push -u origin main
+El proyecto fue inicializado con Git localmente y publicado en el repositorio indicado.
