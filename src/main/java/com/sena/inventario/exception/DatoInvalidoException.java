@@ -1,0 +1,8 @@
+package com.sena.inventario.exception;
+
+public class DatoInvalidoException extends RuntimeException {
+
+    public DatoInvalidoException(String mensaje) {
+        super(mensaje);
+    }
+}
